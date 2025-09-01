@@ -1,0 +1,127 @@
+@font-face {
+	font-family: 'Poppins';
+	font-weight: 500;
+	font-style: normal;
+	src: url('../fonts/Poppins-Medium.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Poppins';
+	font-weight: 400;
+	font-style: normal;
+	src: url('../fonts/Poppins-Regular.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Poppins';
+	font-weight: 600;
+	font-style: normal;
+	src: url('../fonts/Poppins-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-weight: 400;
+	font-style: normal;
+	src: url('../fonts/Roboto-Regular.ttf') format('truetype');
+}
+
+@font-face {
+	font-family: 'Lora';
+	font-weight: 500;
+	font-style: normal;
+	src: url('../fonts/Lora-Medium.ttf') format('truetype');
+}
+
+:root {
+	--accent: #ff6e30;
+	--text: #ffffff;
+	--bg: #1e252b;
+	--bg-2: #283036;
+	--text-second: rgba(255, 255, 255, 0.55);
+
+	--font-family: 'Poppins', sans-serif;
+	--second-family: 'Lora', sans-serif;
+	--third-family: 'Roboto', sans-serif;
+}
+html {
+	position: relative;
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+}
+
+*,
+*::after,
+::before {
+	box-sizing: border-box;
+}
+.no-scroll {
+	overflow: hidden;
+}
+body {
+	font-family: var(--font-family);
+	font-weight: 500;
+	font-size: 16px;
+	color: var(--text-second);
+	background-color: var(--bg);
+	min-width: 320px;
+	min-height: 100vh;
+}
+
+img,
+svg {
+	max-width: 100%;
+	max-height: auto;
+	height: auto;
+	object-fit: cover;
+}
+
+a {
+	display: inline-block;
+	text-decoration: none;
+	color: inherit;
+}
+
+ul {
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+h1,
+h2,
+h3,
+p {
+	margin: 0;
+	padding: 0;
+}
+fieldset {
+	padding: 0;
+	margin: 0;
+	border: 0;
+}
+
+button {
+	padding: 0;
+	border: none;
+	cursor: pointer;
+	background-color: transparent;
+	color: inherit;
+}
+
+input {
+	cursor: pointer;
+}
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: var(--accent) #3d464d;
+}
+
+.container {
+	--width: 1224px;
+	--padding: 10px;
+	max-width: calc(var(--width) + var(--padding) * 2);
+	margin: 0 auto;
+	padding: 0 var(--padding);
+}
